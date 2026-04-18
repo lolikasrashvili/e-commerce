@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eCommerce Store</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<header>
+    <h1 th:text="${storeName}">Mini Market</h1>
+    <p th:text="${welcomeMessage}">Welcome message</p>
+    <p>Support: <span th:text="${supportEmail}"></span></p>
+    <a href="/products/add">Add Product</a>
+</header>
+
+<section>
+    <h2>Products</h2>
+    <div class="product-grid">
+        <div class="card" th:each="product : ${products}">
+            <img th:src="@{/images/{file}(file=${product.imageName})}" alt="product image placeholder">            <h3 th:text="${product.name}">Product Name</h3>
+            <p>Price: <span th:text="${product.price}"></span> GEL</p>
+            <p>Category: <span th:text="${product.category.name}"></span></p>
+            <p>Uploaded file: <span th:text="${product.imageName}"></span></p>
+        </div>
+    </div>
+</section>
+</body>
+</html>

@@ -1,0 +1,20 @@
+spring:
+  profiles:
+    active: dev
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 5MB
+
+store:
+  name: Loli's Market
+  support-email: support@lolismarket.ge
+
+app:
+  welcome-message: Welcome to Loli's eCommerce website
+
+logging:
+  level:
+    com.example.ecommerce: INFO
+  file:
+    name: logs/ecommerce.log

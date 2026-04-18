@@ -1,0 +1,357 @@
+2026-04-18T09:43:09.656+04:00  WARN 28468 --- [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7h4m8s242ms202µs500ns).
+2026-04-18T10:11:29.388+04:00  INFO 28468 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-18T10:11:29.435+04:00  INFO 28468 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-04-18T10:11:29.466+04:00  INFO 28468 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-18T10:11:29.509+04:00  INFO 28468 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-04-18T10:11:29.521+04:00  INFO 28468 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-04-18T10:11:45.985+04:00  INFO 38884 --- [main] c.e.ecommerce.EcommerceApplication       : Starting EcommerceApplication using Java 21.0.1 with PID 38884 (C:\Users\lkasrashvili\Desktop\ecommerce\target\classes started by lkasrashvili in C:\Users\lkasrashvili\Desktop\ecommerce)
+2026-04-18T10:11:45.992+04:00  INFO 38884 --- [main] c.e.ecommerce.EcommerceApplication       : The following 1 profile is active: "dev"
+2026-04-18T10:11:48.111+04:00  INFO 38884 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-18T10:11:48.325+04:00  INFO 38884 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 179 ms. Found 2 JPA repository interfaces.
+2026-04-18T10:11:49.655+04:00  INFO 38884 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-18T10:11:49.689+04:00  INFO 38884 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-18T10:11:49.689+04:00  INFO 38884 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.39]
+2026-04-18T10:11:49.885+04:00  INFO 38884 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-18T10:11:49.886+04:00  INFO 38884 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3760 ms
+2026-04-18T10:11:50.233+04:00  INFO 38884 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-18T10:11:50.807+04:00  INFO 38884 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:9f6b76cb-d3b3-4c3f-9871-9929064fa0c7 user=SA
+2026-04-18T10:11:50.811+04:00  INFO 38884 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-18T10:11:50.946+04:00  INFO 38884 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-18T10:11:51.196+04:00  INFO 38884 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.11.Final
+2026-04-18T10:11:51.324+04:00  INFO 38884 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-04-18T10:11:52.276+04:00  INFO 38884 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-18T10:11:52.493+04:00  INFO 38884 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-18T10:11:54.352+04:00  INFO 38884 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-18T10:11:54.439+04:00  INFO 38884 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-18T10:11:54.976+04:00  WARN 38884 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-18T10:11:55.027+04:00  INFO 38884 --- [main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2026-04-18T10:11:55.869+04:00  INFO 38884 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-04-18T10:11:55.883+04:00  INFO 38884 --- [main] c.e.ecommerce.EcommerceApplication       : Started EcommerceApplication in 11.41 seconds (process running for 12.737)
+2026-04-18T10:12:10.738+04:00  INFO 38884 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-18T10:12:10.739+04:00  INFO 38884 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-18T10:12:10.740+04:00  INFO 38884 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-04-18T10:12:10.824+04:00  INFO 38884 --- [http-nio-8080-exec-1] c.e.ecommerce.controller.WebController   : Opening home page
+2026-04-18T10:21:07.960+04:00  INFO 38884 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-18T10:21:07.974+04:00  INFO 38884 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-04-18T10:21:07.978+04:00  INFO 38884 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-18T10:21:07.985+04:00  INFO 38884 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-04-18T10:21:07.987+04:00  INFO 38884 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-04-18T10:22:31.941+04:00  INFO 34500 --- [main] c.e.ecommerce.EcommerceApplication       : Starting EcommerceApplication using Java 21.0.1 with PID 34500 (C:\Users\lkasrashvili\Desktop\ecommerce\target\classes started by lkasrashvili in C:\Users\lkasrashvili\Desktop\ecommerce)
+2026-04-18T10:22:31.949+04:00  INFO 34500 --- [main] c.e.ecommerce.EcommerceApplication       : The following 1 profile is active: "dev"
+2026-04-18T10:22:34.612+04:00  INFO 34500 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-18T10:22:34.857+04:00  INFO 34500 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 207 ms. Found 2 JPA repository interfaces.
+2026-04-18T10:22:37.077+04:00  INFO 34500 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-18T10:22:37.127+04:00  INFO 34500 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-18T10:22:37.128+04:00  INFO 34500 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.39]
+2026-04-18T10:22:37.429+04:00  INFO 34500 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-18T10:22:37.430+04:00  INFO 34500 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 5319 ms
+2026-04-18T10:22:38.041+04:00  INFO 34500 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-18T10:22:38.898+04:00  INFO 34500 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:0a53059f-718b-4090-a8ff-9ad5c0ddeee4 user=SA
+2026-04-18T10:22:38.906+04:00  INFO 34500 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-18T10:22:39.331+04:00  INFO 34500 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-18T10:22:39.632+04:00  INFO 34500 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.11.Final
+2026-04-18T10:22:39.797+04:00  INFO 34500 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-04-18T10:22:41.377+04:00  INFO 34500 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-18T10:22:41.746+04:00  INFO 34500 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-18T10:22:46.268+04:00  INFO 34500 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-18T10:22:46.483+04:00  INFO 34500 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-18T10:22:47.482+04:00  WARN 34500 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-18T10:22:47.562+04:00  INFO 34500 --- [main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2026-04-18T10:22:48.964+04:00  INFO 34500 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-04-18T10:22:48.986+04:00  INFO 34500 --- [main] c.e.ecommerce.EcommerceApplication       : Started EcommerceApplication in 19.248 seconds (process running for 21.666)
+2026-04-18T10:23:11.658+04:00  INFO 34500 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-18T10:23:11.659+04:00  INFO 34500 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-18T10:23:11.660+04:00  INFO 34500 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-04-18T10:23:11.800+04:00  INFO 34500 --- [http-nio-8080-exec-1] c.e.ecommerce.controller.WebController   : Opening home page
+2026-04-18T10:23:38.324+04:00  INFO 34500 --- [http-nio-8080-exec-3] c.e.ecommerce.controller.WebController   : Opening home page
+2026-04-18T10:26:42.132+04:00  INFO 34500 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-18T10:26:42.146+04:00  INFO 34500 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-04-18T10:26:42.149+04:00  INFO 34500 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-18T10:26:42.155+04:00  INFO 34500 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-04-18T10:26:42.157+04:00  INFO 34500 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-04-18T10:26:51.424+04:00  INFO 35716 --- [main] c.e.ecommerce.EcommerceApplication       : Starting EcommerceApplication using Java 21.0.1 with PID 35716 (C:\Users\lkasrashvili\Desktop\ecommerce\target\classes started by lkasrashvili in C:\Users\lkasrashvili\Desktop\ecommerce)
+2026-04-18T10:26:51.431+04:00  INFO 35716 --- [main] c.e.ecommerce.EcommerceApplication       : The following 1 profile is active: "dev"
+2026-04-18T10:26:53.520+04:00  INFO 35716 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-18T10:26:53.739+04:00  INFO 35716 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 182 ms. Found 2 JPA repository interfaces.
+2026-04-18T10:26:55.294+04:00  INFO 35716 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-18T10:26:55.328+04:00  INFO 35716 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-18T10:26:55.329+04:00  INFO 35716 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.39]
+2026-04-18T10:26:55.516+04:00  INFO 35716 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-18T10:26:55.517+04:00  INFO 35716 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3935 ms
+2026-04-18T10:26:55.942+04:00  INFO 35716 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-18T10:26:56.686+04:00  INFO 35716 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:b1ecbd14-25cc-4032-a834-a56951aad06c user=SA
+2026-04-18T10:26:56.693+04:00  INFO 35716 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-18T10:26:56.868+04:00  INFO 35716 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-18T10:26:57.153+04:00  INFO 35716 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.11.Final
+2026-04-18T10:26:57.328+04:00  INFO 35716 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-04-18T10:26:58.586+04:00  INFO 35716 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-18T10:26:58.926+04:00  INFO 35716 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-18T10:27:02.722+04:00  INFO 35716 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-18T10:27:02.900+04:00  INFO 35716 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-18T10:27:03.809+04:00  WARN 35716 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-18T10:27:03.887+04:00  INFO 35716 --- [main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2026-04-18T10:27:05.087+04:00  INFO 35716 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-04-18T10:27:05.106+04:00  INFO 35716 --- [main] c.e.ecommerce.EcommerceApplication       : Started EcommerceApplication in 15.152 seconds (process running for 16.435)
+2026-04-18T10:27:07.906+04:00  INFO 35716 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-18T10:27:07.906+04:00  INFO 35716 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-18T10:27:07.908+04:00  INFO 35716 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-04-18T10:27:07.985+04:00  INFO 35716 --- [http-nio-8080-exec-1] c.e.ecommerce.controller.WebController   : Opening home page
+2026-04-18T10:30:01.952+04:00  INFO 35716 --- [http-nio-8080-exec-7] c.e.ecommerce.controller.WebController   : Saved product: Laptop
+2026-04-18T10:30:05.748+04:00  INFO 35716 --- [http-nio-8080-exec-8] c.e.ecommerce.controller.WebController   : Opening home page
+2026-04-18T10:40:55.866+04:00  INFO 35716 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-18T10:40:55.880+04:00  INFO 35716 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-04-18T10:40:55.885+04:00  INFO 35716 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-18T10:40:55.891+04:00  INFO 35716 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-04-18T10:40:55.893+04:00  INFO 35716 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-04-18T10:41:06.798+04:00  INFO 31748 --- [main] c.e.ecommerce.EcommerceApplication       : Starting EcommerceApplication using Java 21.0.1 with PID 31748 (C:\Users\lkasrashvili\Desktop\ecommerce\target\classes started by lkasrashvili in C:\Users\lkasrashvili\Desktop\ecommerce)
+2026-04-18T10:41:06.805+04:00  INFO 31748 --- [main] c.e.ecommerce.EcommerceApplication       : The following 1 profile is active: "dev"
+2026-04-18T10:41:08.931+04:00  INFO 31748 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-18T10:41:09.139+04:00  INFO 31748 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 172 ms. Found 2 JPA repository interfaces.
+2026-04-18T10:41:10.772+04:00  INFO 31748 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-18T10:41:10.811+04:00  INFO 31748 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-18T10:41:10.812+04:00  INFO 31748 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.39]
+2026-04-18T10:41:11.016+04:00  INFO 31748 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-18T10:41:11.018+04:00  INFO 31748 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4063 ms
+2026-04-18T10:41:11.441+04:00  INFO 31748 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-18T10:41:12.159+04:00  INFO 31748 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:d3cf2879-c091-4dff-b4b3-6825670eb931 user=SA
+2026-04-18T10:41:12.166+04:00  INFO 31748 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-18T10:41:12.330+04:00  INFO 31748 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-18T10:41:12.569+04:00  INFO 31748 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.11.Final
+2026-04-18T10:41:12.704+04:00  INFO 31748 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-04-18T10:41:13.854+04:00  INFO 31748 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-18T10:41:14.069+04:00  INFO 31748 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-18T10:41:16.189+04:00  INFO 31748 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-18T10:41:16.283+04:00  INFO 31748 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-18T10:41:17.114+04:00  WARN 31748 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-18T10:41:17.193+04:00  INFO 31748 --- [main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2026-04-18T10:41:18.298+04:00  INFO 31748 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-04-18T10:41:18.317+04:00  INFO 31748 --- [main] c.e.ecommerce.EcommerceApplication       : Started EcommerceApplication in 13.185 seconds (process running for 14.329)
+2026-04-18T10:41:19.133+04:00  INFO 31748 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-18T10:41:19.133+04:00  INFO 31748 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-18T10:41:19.135+04:00  INFO 31748 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-04-18T10:41:19.269+04:00  INFO 31748 --- [http-nio-8080-exec-1] c.e.ecommerce.controller.WebController   : Opening home page
+2026-04-18T10:41:25.571+04:00  INFO 31748 --- [http-nio-8080-exec-2] c.e.ecommerce.controller.WebController   : Opening home page
+2026-04-18T10:41:46.451+04:00  INFO 31748 --- [http-nio-8080-exec-7] c.e.ecommerce.controller.WebController   : Opening home page
+2026-04-18T10:48:06.655+04:00  INFO 31748 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-18T10:48:06.672+04:00  INFO 31748 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-04-18T10:48:06.677+04:00  INFO 31748 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-18T10:48:06.685+04:00  INFO 31748 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-04-18T10:48:06.688+04:00  INFO 31748 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-04-18T10:54:45.078+04:00  INFO 31996 --- [main] c.e.ecommerce.EcommerceApplication       : Starting EcommerceApplication using Java 21.0.1 with PID 31996 (C:\Users\lkasrashvili\Desktop\ecommerce\target\classes started by lkasrashvili in C:\Users\lkasrashvili\Desktop\ecommerce)
+2026-04-18T10:54:45.085+04:00  INFO 31996 --- [main] c.e.ecommerce.EcommerceApplication       : The following 1 profile is active: "dev"
+2026-04-18T10:54:47.338+04:00  INFO 31996 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-18T10:54:47.572+04:00  INFO 31996 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 196 ms. Found 2 JPA repository interfaces.
+2026-04-18T10:54:49.445+04:00  INFO 31996 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-18T10:54:49.481+04:00  INFO 31996 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-18T10:54:49.482+04:00  INFO 31996 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.39]
+2026-04-18T10:54:49.673+04:00  INFO 31996 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-18T10:54:49.674+04:00  INFO 31996 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4440 ms
+2026-04-18T10:54:50.088+04:00  INFO 31996 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-18T10:54:51.009+04:00  INFO 31996 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:b2ec7389-5fe4-4a19-925d-a0058ed83ac5 user=SA
+2026-04-18T10:54:51.018+04:00  INFO 31996 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-18T10:54:51.219+04:00  INFO 31996 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-18T10:54:51.562+04:00  INFO 31996 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.11.Final
+2026-04-18T10:54:51.752+04:00  INFO 31996 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-04-18T10:54:53.408+04:00  INFO 31996 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-18T10:54:53.727+04:00  INFO 31996 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-18T10:54:57.706+04:00  INFO 31996 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-18T10:54:57.902+04:00  INFO 31996 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-18T10:54:58.748+04:00  WARN 31996 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-18T10:54:58.830+04:00  INFO 31996 --- [main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2026-04-18T10:54:59.954+04:00  INFO 31996 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-04-18T10:54:59.971+04:00  INFO 31996 --- [main] c.e.ecommerce.EcommerceApplication       : Started EcommerceApplication in 16.379 seconds (process running for 17.467)
+2026-04-18T10:55:00.151+04:00  INFO 31996 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-18T10:55:00.153+04:00  INFO 31996 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-18T10:55:00.156+04:00  INFO 31996 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-04-18T10:55:00.293+04:00  INFO 31996 --- [http-nio-8080-exec-1] c.e.ecommerce.controller.WebController   : Opening home page
+2026-04-18T10:55:09.468+04:00  INFO 31996 --- [http-nio-8080-exec-2] c.e.ecommerce.controller.WebController   : Opening home page
+2026-04-18T10:55:23.824+04:00  INFO 31996 --- [http-nio-8080-exec-7] c.e.ecommerce.controller.WebController   : Opening home page
+2026-04-18T11:02:07.219+04:00  INFO 31996 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-18T11:02:07.233+04:00  INFO 31996 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-04-18T11:02:07.237+04:00  INFO 31996 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-18T11:02:07.243+04:00  INFO 31996 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-04-18T11:02:07.245+04:00  INFO 31996 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-04-18T11:02:22.304+04:00  INFO 41600 --- [main] c.e.ecommerce.EcommerceApplication       : Starting EcommerceApplication using Java 21.0.1 with PID 41600 (C:\Users\lkasrashvili\Desktop\ecommerce\target\classes started by lkasrashvili in C:\Users\lkasrashvili\Desktop\ecommerce)
+2026-04-18T11:02:22.311+04:00  INFO 41600 --- [main] c.e.ecommerce.EcommerceApplication       : The following 1 profile is active: "dev"
+2026-04-18T11:02:24.518+04:00  INFO 41600 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-18T11:02:24.734+04:00  INFO 41600 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 178 ms. Found 2 JPA repository interfaces.
+2026-04-18T11:02:26.551+04:00  INFO 41600 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-18T11:02:26.594+04:00  INFO 41600 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-18T11:02:26.595+04:00  INFO 41600 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.39]
+2026-04-18T11:02:26.863+04:00  INFO 41600 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-18T11:02:26.863+04:00  INFO 41600 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4398 ms
+2026-04-18T11:02:27.308+04:00  INFO 41600 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-18T11:02:28.086+04:00  INFO 41600 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:6f32a8ec-3a74-44a1-ba05-c3ced5435e33 user=SA
+2026-04-18T11:02:28.092+04:00  INFO 41600 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-18T11:02:28.272+04:00  INFO 41600 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-18T11:02:28.592+04:00  INFO 41600 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.11.Final
+2026-04-18T11:02:28.768+04:00  INFO 41600 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-04-18T11:02:30.059+04:00  INFO 41600 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-18T11:02:30.357+04:00  INFO 41600 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-18T11:02:32.605+04:00  INFO 41600 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-18T11:02:32.708+04:00  INFO 41600 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-18T11:02:33.516+04:00  WARN 41600 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-18T11:02:33.590+04:00  INFO 41600 --- [main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2026-04-18T11:02:34.766+04:00  INFO 41600 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-04-18T11:02:34.786+04:00  INFO 41600 --- [main] c.e.ecommerce.EcommerceApplication       : Started EcommerceApplication in 14.232 seconds (process running for 15.524)
+2026-04-18T11:04:02.504+04:00  INFO 41600 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-18T11:04:02.520+04:00  INFO 41600 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-04-18T11:04:02.523+04:00  INFO 41600 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-18T11:04:02.529+04:00  INFO 41600 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-04-18T11:04:02.531+04:00  INFO 41600 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-04-18T11:04:14.139+04:00  INFO 41708 --- [main] c.e.ecommerce.EcommerceApplication       : Starting EcommerceApplication using Java 21.0.1 with PID 41708 (C:\Users\lkasrashvili\Desktop\ecommerce\target\classes started by lkasrashvili in C:\Users\lkasrashvili\Desktop\ecommerce)
+2026-04-18T11:04:14.145+04:00  INFO 41708 --- [main] c.e.ecommerce.EcommerceApplication       : The following 1 profile is active: "dev"
+2026-04-18T11:04:16.235+04:00  INFO 41708 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-18T11:04:16.436+04:00  INFO 41708 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 165 ms. Found 2 JPA repository interfaces.
+2026-04-18T11:04:17.910+04:00  INFO 41708 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-18T11:04:17.946+04:00  INFO 41708 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-18T11:04:17.947+04:00  INFO 41708 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.39]
+2026-04-18T11:04:18.179+04:00  INFO 41708 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-18T11:04:18.180+04:00  INFO 41708 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3897 ms
+2026-04-18T11:04:18.590+04:00  INFO 41708 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-18T11:04:19.367+04:00  INFO 41708 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:fb6acfe8-80cf-49bd-9497-4a9a92adef6d user=SA
+2026-04-18T11:04:19.375+04:00  INFO 41708 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-18T11:04:19.551+04:00  INFO 41708 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-18T11:04:19.847+04:00  INFO 41708 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.11.Final
+2026-04-18T11:04:20.009+04:00  INFO 41708 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-04-18T11:04:21.352+04:00  INFO 41708 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-18T11:04:21.593+04:00  INFO 41708 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-18T11:04:24.136+04:00  INFO 41708 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-18T11:04:24.258+04:00  INFO 41708 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-18T11:04:25.056+04:00  WARN 41708 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-18T11:04:25.129+04:00  INFO 41708 --- [main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2026-04-18T11:04:26.238+04:00  INFO 41708 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-04-18T11:04:26.253+04:00  INFO 41708 --- [main] c.e.ecommerce.EcommerceApplication       : Started EcommerceApplication in 13.674 seconds (process running for 14.795)
+2026-04-18T11:16:58.049+04:00  INFO 41708 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-18T11:16:58.066+04:00  INFO 41708 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-04-18T11:16:58.072+04:00  INFO 41708 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-18T11:16:58.081+04:00  INFO 41708 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-04-18T11:16:58.083+04:00  INFO 41708 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-04-18T11:17:11.515+04:00  INFO 41452 --- [main] c.e.ecommerce.EcommerceApplication       : Starting EcommerceApplication using Java 21.0.1 with PID 41452 (C:\Users\lkasrashvili\Desktop\ecommerce\target\classes started by lkasrashvili in C:\Users\lkasrashvili\Desktop\ecommerce)
+2026-04-18T11:17:11.522+04:00  INFO 41452 --- [main] c.e.ecommerce.EcommerceApplication       : The following 1 profile is active: "dev"
+2026-04-18T11:17:13.842+04:00  INFO 41452 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-18T11:17:14.084+04:00  INFO 41452 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 203 ms. Found 2 JPA repository interfaces.
+2026-04-18T11:17:16.003+04:00  INFO 41452 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-18T11:17:16.073+04:00  INFO 41452 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-18T11:17:16.074+04:00  INFO 41452 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.39]
+2026-04-18T11:17:16.323+04:00  INFO 41452 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-18T11:17:16.324+04:00  INFO 41452 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4640 ms
+2026-04-18T11:17:16.883+04:00  INFO 41452 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-18T11:17:17.181+04:00  INFO 41452 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.11.Final
+2026-04-18T11:17:17.312+04:00  INFO 41452 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-04-18T11:17:18.537+04:00  INFO 41452 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-18T11:17:18.672+04:00  INFO 41452 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-18T11:17:19.382+04:00  INFO 41452 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:ecommercedb user=SA
+2026-04-18T11:17:19.390+04:00  INFO 41452 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-18T11:17:19.630+04:00  INFO 41452 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-18T11:17:22.410+04:00  INFO 41452 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-18T11:17:22.607+04:00  INFO 41452 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-18T11:17:23.380+04:00  WARN 41452 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-18T11:17:23.444+04:00  INFO 41452 --- [main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2026-04-18T11:17:24.322+04:00  INFO 41452 --- [main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:ecommercedb'
+2026-04-18T11:17:24.508+04:00  INFO 41452 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-04-18T11:17:24.525+04:00  INFO 41452 --- [main] c.e.ecommerce.EcommerceApplication       : Started EcommerceApplication in 14.831 seconds (process running for 16.266)
+2026-04-18T11:17:33.709+04:00  INFO 41452 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-18T11:17:33.711+04:00  INFO 41452 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-18T11:17:33.713+04:00  INFO 41452 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-04-18T11:17:33.831+04:00  INFO 41452 --- [http-nio-8080-exec-1] c.e.ecommerce.controller.WebController   : Opening home page
+2026-04-18T11:18:33.839+04:00  INFO 41452 --- [http-nio-8080-exec-7] c.e.ecommerce.controller.WebController   : Opening home page
+2026-04-18T11:29:41.235+04:00  INFO 41452 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-18T11:29:41.250+04:00  INFO 41452 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-04-18T11:29:41.254+04:00  INFO 41452 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-18T11:29:41.257+04:00  INFO 41452 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-04-18T11:29:41.261+04:00  INFO 41452 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-04-18T11:29:53.015+04:00  INFO 42888 --- [main] c.e.ecommerce.EcommerceApplication       : Starting EcommerceApplication using Java 21.0.1 with PID 42888 (C:\Users\lkasrashvili\Desktop\ecommerce\target\classes started by lkasrashvili in C:\Users\lkasrashvili\Desktop\ecommerce)
+2026-04-18T11:29:53.022+04:00  INFO 42888 --- [main] c.e.ecommerce.EcommerceApplication       : The following 1 profile is active: "dev"
+2026-04-18T11:29:55.204+04:00  INFO 42888 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-18T11:29:55.404+04:00  INFO 42888 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 170 ms. Found 2 JPA repository interfaces.
+2026-04-18T11:29:56.988+04:00  INFO 42888 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-18T11:29:57.025+04:00  INFO 42888 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-18T11:29:57.026+04:00  INFO 42888 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.39]
+2026-04-18T11:29:57.242+04:00  INFO 42888 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-18T11:29:57.244+04:00  INFO 42888 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4069 ms
+2026-04-18T11:29:57.670+04:00  INFO 42888 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-18T11:29:57.859+04:00  INFO 42888 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.11.Final
+2026-04-18T11:29:57.973+04:00  INFO 42888 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-04-18T11:29:58.988+04:00  INFO 42888 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-18T11:29:59.097+04:00  INFO 42888 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-18T11:29:59.673+04:00  INFO 42888 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:ecommercedb user=SA
+2026-04-18T11:29:59.678+04:00  INFO 42888 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-18T11:29:59.807+04:00  INFO 42888 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-18T11:30:02.048+04:00  INFO 42888 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-18T11:30:02.184+04:00  INFO 42888 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-18T11:30:02.196+04:00  INFO 42888 --- [main] c.e.ecommerce.config.DevProfileLogger    : Application started with DEV profile
+2026-04-18T11:30:02.907+04:00  WARN 42888 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-18T11:30:02.983+04:00  INFO 42888 --- [main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2026-04-18T11:30:03.832+04:00  INFO 42888 --- [main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:ecommercedb'
+2026-04-18T11:30:04.012+04:00  INFO 42888 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-04-18T11:30:04.029+04:00  INFO 42888 --- [main] c.e.ecommerce.EcommerceApplication       : Started EcommerceApplication in 12.634 seconds (process running for 13.97)
+2026-04-18T12:55:49.154+04:00  WARN 42888 --- [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7m18s51ms993µs800ns).
+2026-04-18T13:04:12.406+04:00  INFO 42888 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-18T13:04:12.430+04:00  INFO 42888 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-04-18T13:04:12.441+04:00  INFO 42888 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-18T13:04:12.455+04:00  INFO 42888 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-04-18T13:04:12.463+04:00  INFO 42888 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
